@@ -1,0 +1,39 @@
+section.hero {
+  width: min(375px, 100% - 1.25rem * 2);
+  margin-inline: auto;
+  text-align: center;
+
+  display: flex;
+  justify-content: center;
+
+  & div {
+    display: grid;
+    gap: 1rem;
+    padding-block: 3rem 12rem;
+
+    & p {
+      font: 400 0.875rem/1.4 var(--ff-default);
+    }
+  }
+}
+
+@media (width >= 90rem) {
+  section.hero {
+    width: min(90rem, 100% - 10rem * 2);
+    margin-inline: auto;
+
+    display: flex;
+    justify-content: center;
+
+    & div {
+      max-width: 41rem;
+      display: grid;
+      gap: 1rem;
+      padding-block: 10.25rem 29rem;
+
+      & p {
+        font: 400 1.25rem/1.4 var(--ff-default);
+      }
+    }
+  }
+}
