@@ -1,0 +1,66 @@
+nav#top {
+  max-width: 375px;
+  width: 100%;
+  margin-top: 1.25rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  & a:nth-child(1) {
+    display: none;
+  }
+
+  & .button {
+    background-color: var(--pink-dark);
+    padding-inline: 1.25rem;
+    position: relative;
+    overflow: hidden;
+
+    & span {
+      position: relative;
+      z-index: 1;
+      font: 700 0.875rem / auto var(--ff-default);
+    }
+
+    &:hover::before {
+      scale: 1;
+    }
+
+    &::before {
+      content: "";
+
+      width: 100%;
+      height: 200%;
+      aspect-ratio: 1/1;
+      border-radius: 100%;
+      background: var(--pink-base);
+
+      position: absolute;
+      top: -50%;
+      left: 0;
+      scale: 0;
+
+      transition: scale 300ms;
+    }
+  }
+}
+
+@media (width >= 90em) {
+  nav#top {
+    max-width: 90em;
+    width: 100%;
+
+    margin-top: 1.25rem;
+
+    & a:nth-child(1) {
+      display: initial;
+    }
+
+    & a:nth-child(2) {
+      display: none;
+    }
+  }
+}
