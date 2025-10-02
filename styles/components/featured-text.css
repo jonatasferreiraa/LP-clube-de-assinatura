@@ -61,58 +61,92 @@ section.featured-text {
       display: grid;
       align-items: center;
 
+      &:hover {
+        & img {
+          opacity: 0;
+
+          &:nth-child(1) {
+            position: absolute;
+
+            width: 5rem;
+            bottom: 3.125rem;
+            left: 0;
+
+            transform: rotate(90deg);
+            animation: apper 1s 1s ease forwards;
+            transition: rotate 300ms ease, scale 300ms ease;
+
+            &:hover {
+              scale: 1.1;
+              rotate: 15deg;
+            }
+          }
+
+          &:nth-child(2) {
+            position: absolute;
+
+            width: 5.5rem;
+            top: 1.75rem;
+            left: 50%;
+            transform: translateX(-50%);
+
+            animation: apper 1s ease forwards;
+            transition: rotate 300ms ease, scale 300ms ease;
+
+            &:hover {
+              scale: 1.1;
+              rotate: 15deg;
+            }
+          }
+
+          &:nth-child(3) {
+            position: absolute;
+
+            width: 4.5rem;
+            bottom: 2rem;
+            right: 0;
+            transform: rotate(-20deg);
+            animation: apper 1s 2s ease forwards;
+            transition: rotate 300ms ease, scale 300ms ease;
+
+            &:hover {
+              scale: 1.1;
+              rotate: 15deg;
+            }
+          }
+        }
+
+        & h2 {
+          font-size: var(--txt-lg);
+
+          & strong {
+            color: var(--blue-light);
+            font-weight: 700;
+          }
+
+          & span:nth-child(1) {
+            opacity: 50%;
+            filter: grayscale(1);
+
+            animation: color-initial 200ms ease forwards;
+          }
+
+          & span:nth-child(2) {
+            opacity: 50%;
+            filter: grayscale(1);
+
+            animation: color-initial 100ms 1s ease forwards;
+          }
+          & span:nth-child(3) {
+            opacity: 50%;
+            filter: grayscale(1);
+            animation: color-initial 100ms 2s ease forwards;
+          }
+        }
+      }
+
       & img {
         opacity: 0;
-
-        &:nth-child(1) {
-          position: absolute;
-
-          width: 5rem;
-          bottom: 3.125rem;
-          left: 0;
-
-          transform: rotate(90deg);
-          animation: apper 1s 1s ease forwards;
-          transition: rotate 300ms ease, scale 300ms ease;
-
-          &:hover {
-            scale: 1.1;
-            rotate: 15deg;
-          }
-        }
-
-        &:nth-child(2) {
-          position: absolute;
-
-          width: 5.5rem;
-          top: 1.75rem;
-          left: 50%;
-          transform: translateX(-50%);
-
-          animation: apper 1s ease forwards;
-          transition: rotate 300ms ease, scale 300ms ease;
-
-          &:hover {
-            scale: 1.1;
-            rotate: 15deg;
-          }
-        }
-
-        &:nth-child(3) {
-          position: absolute;
-
-          width: 4.5rem;
-          bottom: 2rem;
-          right: 0;
-          transform: rotate(-20deg);
-          animation: apper 1s 2s ease forwards;
-          transition: rotate 300ms ease, scale 300ms ease;
-
-          &:hover {
-            scale: 1.1;
-            rotate: 15deg;
-          }
-        }
       }
 
       & h2 {
@@ -123,23 +157,9 @@ section.featured-text {
           font-weight: 700;
         }
 
-        & span:nth-child(1) {
-          opacity: 50%;
+        & span {
           filter: grayscale(1);
-
-          animation: color-initial 200ms ease forwards;
-        }
-
-        & span:nth-child(2) {
           opacity: 50%;
-          filter: grayscale(1);
-
-          animation: color-initial 100ms 1s ease forwards;
-        }
-        & span:nth-child(3) {
-          opacity: 50%;
-          filter: grayscale(1);
-          animation: color-initial 100ms 2s ease forwards;
         }
       }
     }
