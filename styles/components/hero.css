@@ -1,12 +1,17 @@
 section.hero {
-  width: min(375px, 100% - 1.25rem * 2);
-  margin-inline: auto;
-  text-align: center;
+  background: url(/assets/images/backgrounds/hero-background.png) no-repeat top
+    center/cover;
+  margin-top: -116px;
 
   display: flex;
   justify-content: center;
 
-  & div {
+  & .hero-content {
+    width: min(375px, 100% - 1.25rem * 2);
+    margin-inline: auto;
+    text-align: center;
+    margin-top: 116px;
+
     display: grid;
     gap: 1rem;
     padding-block: 3rem 12rem;
@@ -19,14 +24,17 @@ section.hero {
 
 @media (width >= 90rem) {
   section.hero {
-    width: min(90rem, 100% - 10rem * 2);
-    margin-inline: auto;
-
     display: flex;
     justify-content: center;
 
-    & div {
+    margin-top: -164px;
+
+    & .hero-content {
+      width: min(90rem, 100% - 10rem * 2);
+      margin-inline: auto;
+      margin-top: 164px;
       max-width: 41rem;
+
       display: grid;
       gap: 1rem;
       padding-block: 10.25rem 29rem;

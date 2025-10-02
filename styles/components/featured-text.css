@@ -1,4 +1,4 @@
-section.benefits {
+section.featured-text {
   width: min(375px, 100% - 1.25rem * 2);
   margin-inline: auto;
 
@@ -48,7 +48,7 @@ section.benefits {
 }
 
 @media (width >= 90rem) {
-  section.benefits {
+  section.featured-text {
     width: min(90rem, 100% - 9.5rem * 2);
     margin-inline: auto;
 
