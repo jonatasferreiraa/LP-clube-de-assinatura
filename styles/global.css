@@ -111,6 +111,8 @@ ul[role="list"] {
   }
 }
 
+/* Utilitys */
+
 .button-blue {
   background-color: var(--blue-dark);
   position: relative;
@@ -144,11 +146,19 @@ ul[role="list"] {
   }
 }
 
+.desktop-only {
+  display: none;
+}
+
 @media (width >= 90rem) {
   :root {
     --txt-xl: 3rem;
     --txt-lg: 2rem;
     --txt-md: 0.875rem;
     --txt-base: 1rem;
+  }
+
+  .desktop-only {
+    display: initial;
   }
 }

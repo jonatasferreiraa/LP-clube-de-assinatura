@@ -196,15 +196,21 @@ section#pricing {
       display: flex;
       justify-content: center;
       gap: 16px;
-      margin-block: 3.5rem 18.875rem;
+      margin-block: 5.4375rem 18.875rem;
 
+      position: relative;
+
+      &:hover {
+      }
+
+      /* cards da direita e esquerda */
       & div.card {
+        width: 18rem;
         padding: 2rem 1.75rem 1.75rem 1.75rem;
 
         background-color: var(--shape-base);
         border: 1px solid var(--shape-stroke);
         border-radius: 1.5rem;
-        width: 272px;
 
         display: flex;
         flex-direction: column;
@@ -262,19 +268,31 @@ section#pricing {
           }
         }
       }
-
+      
+      /* card em destaque */
       & div.card-highlight {
+        width: 18rem;
         padding: 2rem 1.75rem 1.75rem 1.75rem;
 
         background-color: var(--shape-base);
         border: 1px solid var(--shape-stroke);
         border-radius: 1.5rem;
-        width: 272px;
 
         display: flex;
         flex-direction: column;
         justify-content: space-between;
-        gap: 70px;
+
+        position: relative;
+
+        z-index: 1;
+
+        & > img {
+          width: 45px;
+          height: 49px;
+
+          position: absolute;
+          top: -50px;
+        }
 
         & .price {
           display: flex;
@@ -344,6 +362,55 @@ section#pricing {
             border-radius: 0.5rem;
             width: 100%;
           }
+        }
+      }
+
+      /* card da esquerda */
+      & div.card:nth-child(2) {
+        rotate: -8deg;
+      }
+
+      /* card da direita */
+      & div.card:nth-child(4) {
+        rotate: 8deg;
+      }
+
+      /* estrelas esquerda */
+      & div.stars-left {
+        position: relative;
+        top: 0;
+        right: 20px;
+
+        img:nth-child(1) {
+          width: 0.8125rem;
+          position: absolute;
+          top: 30px;
+          right: 25px;
+        }
+
+        img:nth-child(2) {
+          width: 1.625rem;
+        }
+      }
+
+      /* estrelas direita */
+      & div.stars-right {
+        position: relative;
+        top: 40px;
+        right: 30px;
+
+        img:nth-child(1) {
+          width: 0.8125rem;
+          position: absolute;
+          bottom: 0;
+          right: 15px;
+        }
+
+        img:nth-child(2) {
+          width: 1.625rem;
+          position: absolute;
+          bottom: 0;
+          left: 0;
         }
       }
     }
