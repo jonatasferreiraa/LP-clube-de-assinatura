@@ -209,17 +209,26 @@ section.kit {
         }
       }
 
+      /* elementos */
+
       & #pin {
         position: absolute;
         top: 50%;
         left: 25%;
+
+        transform: translate(150%, -50%);
+        animation: pin-slide-out 800ms ease forwards;
+        transition: transform 800ms ease;
 
         /* imagem */
 
         & img {
           width: 13.875rem;
           height: auto;
-          transform: rotate(-10deg);
+
+          scale: 0.5;
+          rotate: 0;
+          transition: rotate 800ms ease, scale 800ms ease;
         }
 
         & div {
@@ -230,12 +239,18 @@ section.kit {
             position: relative;
             top: 60px;
             right: 50px;
+
+            scale: 0.5;
+            transition: scale 800ms ease;
           }
 
           & p {
             position: relative;
             right: 75px;
             top: 50px;
+
+            scale: 0.5;
+            transition: scale 800ms ease;
           }
         }
       }
@@ -243,26 +258,36 @@ section.kit {
       & #book {
         text-align: center;
         position: relative;
-        z-index: 1;
 
         & img {
           width: 467px;
           height: auto;
+          position: relative;
         }
 
         & div {
+          transform: translate(17%, 200%);
+          transition: transform 800ms ease;
+          animation: arrow-book-out 800ms ease forwards;
+
           /* arrow */
           & img {
             width: 174.5px;
             position: relative;
             right: 20%;
             top: 10px;
+
+            scale: 0.5;
+            transition: scale 800ms ease;
           }
 
           & p {
             position: relative;
             right: 26%;
             top: 0px;
+
+            scale: 0.5;
+            transition: scale 800ms ease;
           }
         }
       }
@@ -273,13 +298,16 @@ section.kit {
         position: absolute;
 
         & img[src*="bookmark-yellow"] {
-          transform: rotate(12deg);
           width: 10.75rem;
           height: 100%;
+
+          rotate: 0;
+          transform: translate(-65%, 50px);
+          animation: bookmark-yellow-slide-out 400ms ease forwards;
+          transition: transform 800ms ease, rotate 800ms ease;
         }
 
         & img[src*="bookmark-purple"] {
-          transform: rotate(22deg);
           width: 10.75rem;
           height: 100%;
 
@@ -288,9 +316,18 @@ section.kit {
           top: 87px;
 
           z-index: -1;
+
+          rotate: 0;
+          transform: translate(-130%, 0);
+          animation: bookmark-purple-slide-out 400ms ease forwards;
+          transition: transform 800ms ease, rotate 800ms ease;
         }
 
         & div {
+          transform: translate(-200px, -150px);
+          animation: arrow-bookmark-out 400ms ease forwards;
+          transition: transform 800ms ease;
+
           /* arrow */
           & img {
             width: 145.45px;
@@ -306,6 +343,259 @@ section.kit {
           }
         }
       }
+
+      /* hover do kit-content */
+
+      &:hover {
+        & #pin {
+          position: absolute;
+          top: 50%;
+          left: 25.5%;
+
+          animation: pin-slide-in 800ms ease forwards;
+
+          /* imagem */
+
+          & img {
+            width: 13.875rem;
+            height: auto;
+            rotate: -10deg;
+            scale: 1;
+          }
+
+          & div {
+            /* arrow */
+            & img {
+              width: 6.5rem;
+
+              scale: 1;
+              position: relative;
+              top: 80px;
+              right: 70px;
+            }
+
+            & p {
+              position: relative;
+              right: 110px;
+              top: 70px;
+
+              scale: 1;
+            }
+          }
+        }
+
+        & #book {
+          & div {
+            animation: arrow-book 800ms ease forwards;
+
+            /* arrow */
+            & img {
+              width: 174.5px;
+              position: relative;
+              right: 20%;
+              top: 10px;
+              z-index: -1;
+
+              scale: 1;
+            }
+
+            & p {
+              position: relative;
+              right: 26%;
+              top: 0px;
+
+              scale: 1;
+            }
+          }
+        }
+
+        & #bookmark {
+          top: 15%;
+          right: 14%;
+          position: absolute;
+
+          & img[src*="bookmark-yellow"] {
+            width: 10.75rem;
+            height: 100%;
+
+            rotate: 12deg;
+            animation: bookmark-yellow-slide 800ms ease forwards;
+          }
+
+          & img[src*="bookmark-purple"] {
+            width: 10.75rem;
+            height: 100%;
+
+            position: relative;
+            right: 70px;
+            top: 87px;
+
+            z-index: -1;
+
+            rotate: 22deg;
+            animation: bookmark-purple-slide 800ms ease forwards;
+          }
+
+          & div {
+            transform: translate(0, 0);
+            animation: arrow-bookmark-in 800ms ease forwards;
+
+            /* arrow */
+            & img {
+              width: 145.45px;
+              position: relative;
+              left: 80px;
+              top: 50px;
+            }
+
+            & p {
+              position: relative;
+              top: 50px;
+              right: 0;
+            }
+          }
+        }
+      }
+
     }
+  }
+}
+
+@keyframes pin-slide-in {
+  0% {
+    transform: translate(150%, -50%);
+  }
+
+  70% {
+    transform: translate(-5%, 0);
+  }
+
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+@keyframes pin-slide-out {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  100% {
+    transform: translate(150%, -50%);
+  }
+}
+
+@keyframes bookmark-yellow-slide {
+  0% {
+    transform: translate(-65%, 50px);
+  }
+
+  70% {
+    transform: translate(5%, 0);
+  }
+
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+@keyframes bookmark-yellow-slide-out {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  100% {
+    transform: translate(-65%, 50px);
+  }
+}
+
+@keyframes bookmark-purple-slide {
+  0% {
+    transform: translate(-130%, 0);
+  }
+
+  70% {
+    transform: translate(5%, 0);
+  }
+
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+@keyframes bookmark-purple-slide-out {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  100% {
+    transform: translate(-130%, 0);
+  }
+}
+
+@keyframes arrow-bookmark-in {
+  0% {
+    transform: translate(-200px, -150px);
+  }
+
+  70% {
+    transform: translate(5%, 0);
+  }
+
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+@keyframes arrow-bookmark-out {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  100% {
+    transform: translate(-200px, -150px);
+  }
+}
+
+@keyframes rotate-purple {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(22deg);
+  }
+}
+
+@keyframes rotate-yellow {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(11deg);
+  }
+}
+
+@keyframes arrow-book {
+  0% {
+    transform: translate(17%, 200%);
+  }
+
+  70% {
+    transform: translate(-10px, 0);
+  }
+
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+@keyframes arrow-book-out {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  100% {
+    transform: translate(17%, 200%);
   }
 }

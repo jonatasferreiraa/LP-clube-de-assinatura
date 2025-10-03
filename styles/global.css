@@ -41,12 +41,14 @@ html {
   font: var(--txt-default);
   color: var(--color-text-body);
   background-color: var(--shape-background);
+
+  overflow-x: hidden;
 }
 
 h1,
 h2 {
   color: var(--color-text-title);
-  line-height: auto;
+  line-height: normal;
 }
 
 h1 {
@@ -59,7 +61,7 @@ h2 {
 
 a {
   font-size: var(--text-md);
-  line-height: auto;
+  line-height: normal;
   font-weight: 700;
   color: #f8fbfb;
   text-decoration: none;
