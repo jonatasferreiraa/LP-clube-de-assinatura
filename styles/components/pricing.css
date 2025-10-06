@@ -21,70 +21,80 @@ section#pricing {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 16px;
+    align-items: center;
 
-    & div.card {
-      padding: 2rem 1.75rem 1.75rem 1.75rem;
 
-      background-color: var(--shape-base);
-      border: 1px solid var(--shape-stroke);
-      border-radius: 1.5rem;
-      width: 272px;
+    & > div:nth-child(1){
+      
+      & div.monthly-card{
+        padding: 2rem 1.75rem 1.75rem 1.75rem;
+  
+        background-color: var(--shape-base);
+        border: 1px solid var(--shape-stroke);
+        border-radius: 1.5rem;
+        width: 17rem;
+        height: 25rem;
 
-      display: flex;
+        display: flex;
       flex-direction: column;
       justify-content: space-between;
-
-      & .price {
-        display: flex;
-        flex-direction: column;
-        align-items: start;
-
-        & h3 {
-          color: var(--blue-light);
-        }
-
-        & zin-pricing {
-          padding-block: 1.5rem 0.5rem;
-          font: 700 2.5rem / normal var(--ff-default);
-
-          & small {
-            font: 700 1rem / normal var(--ff-default);
+       
+        
+        & .price {
+          display: flex;
+          flex-direction: column;
+          align-items: start;
+         
+          & h3 {
+            color: var(--blue-light);
+          }
+  
+          & zin-pricing {
+            padding-block: 1.5rem 0.5rem;
+            font: 700 2.5rem / normal var(--ff-default);
+  
+            & small {
+              font: 700 1rem / normal var(--ff-default);
+            }
+          }
+  
+          p {
+            font: 400 0.875rem/1.4 var(--ff-default);
           }
         }
-
-        p {
-          font: 400 0.875rem/1.4 var(--ff-default);
-        }
-      }
-
-      & .details {
-        display: flex;
-        flex-direction: column;
-        align-items: start;
-
-        gap: 1.5rem;
-
-        & ul {
-          display: grid;
-          gap: 13px;
-        }
-
-        & ul li {
-          font: 400 0.75rem/1.4 var(--ff-default);
-
+  
+        & .details {
+    
           display: flex;
-          gap: 0.5rem;
-        }
-
-        & a {
-          font: 700 0.875rem / normal var(--ff-default);
-
-          background-color: var(--blue-dark);
-          padding: 0.75rem 3.34375rem;
-          border-radius: 0.5rem;
-          width: 100%;
+          flex-direction: column;
+          align-items: start;
+          justify-content: flex-end;
+  
+          gap: 1.5rem;
+  
+          & ul {
+            display: grid;
+            gap: 13px;
+          }
+  
+          & ul li {
+            font: 400 0.75rem/1.4 var(--ff-default);
+  
+            display: flex;
+            gap: 0.5rem;
+          }
+  
+          & a {
+            font: 700 0.875rem / normal var(--ff-default);
+  
+            background-color: var(--blue-dark);
+            padding: 0.75rem 3.34375rem;
+            border-radius: 0.5rem;
+            width: 100%;
+          }
         }
       }
+
     }
 
     & div.card-highlight {
@@ -93,12 +103,14 @@ section#pricing {
       background-color: var(--shape-base);
       border: 1px solid var(--shape-stroke);
       border-radius: 1.5rem;
-      width: 272px;
+      width: 17rem;
+      height: 25rem;
 
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 70px;
+
+      
 
       & .price {
         display: flex;
@@ -141,7 +153,6 @@ section#pricing {
         display: flex;
         flex-direction: column;
         align-items: start;
-
         gap: 1.5rem;
 
         & ul {
@@ -162,6 +173,7 @@ section#pricing {
 
         & a {
           font: 700 0.875rem / normal var(--ff-default);
+          line-height: none;
 
           background-color: var(--pink-dark);
           padding: 0.75rem 3.34375rem;
@@ -170,14 +182,89 @@ section#pricing {
         }
       }
     }
+
+    & > div:nth-child(3){
+      
+      & div.annual-card {
+        padding: 2rem 1.75rem 1.75rem 1.75rem;
+  
+        background-color: var(--shape-base);
+        border: 1px solid var(--shape-stroke);
+        border-radius: 1.5rem;
+        width: 17rem;
+        height: 25rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+       
+        
+        & .price {
+          display: flex;
+          flex-direction: column;
+          align-items: start;
+         
+          & h3 {
+            color: var(--blue-light);
+          }
+  
+          & zin-pricing {
+            padding-block: 1.5rem 0.5rem;
+            font: 700 2.5rem / normal var(--ff-default);
+  
+            & small {
+              font: 700 1rem / normal var(--ff-default);
+            }
+          }
+  
+          p {
+            font: 400 0.875rem/1.4 var(--ff-default);
+          }
+        }
+  
+        & .details {
+    
+          display: flex;
+          flex-direction: column;
+          align-items: start;
+          justify-content: flex-end;
+  
+          gap: 1.5rem;
+  
+          & ul {
+            display: grid;
+            gap: 13px;
+          }
+  
+          & ul li {
+            font: 400 0.75rem/1.4 var(--ff-default);
+  
+            display: flex;
+            gap: 0.5rem;
+          }
+  
+          & a {
+            font: 700 0.875rem / normal var(--ff-default);
+  
+            background-color: var(--blue-dark);
+            padding: 0.75rem 3.34375rem;
+            border-radius: 0.5rem;
+            width: 100%;
+          }
+        }
+      }
+
+    }
   }
 }
 
+/* desktop */
 @media (width >= 90rem) {
+
   section#pricing {
     width: 100%;
     max-width: 90rem;
     margin-inline: auto;
+    min-height: 77.125rem;
 
     background: url(/assets/images/backgrounds/pricing-background.png) no-repeat
       top center/cover;
@@ -192,89 +279,178 @@ section#pricing {
       padding-block: 6.5rem 3rem;
     }
 
+    /* conteiner pai: cards */
     & .pricing-content {
       display: flex;
       justify-content: center;
+      align-items: center;
+      
       gap: 16px;
-      margin-block: 5.4375rem 18.875rem;
+      margin-top: 118px;
 
       position: relative;
 
-      &:hover {
-      }
 
-      /* cards da direita e esquerda */
-      & div.card {
-        width: 18rem;
-        padding: 2rem 1.75rem 1.75rem 1.75rem;
+    
 
-        background-color: var(--shape-base);
-        border: 1px solid var(--shape-stroke);
-        border-radius: 1.5rem;
+      /* hover do container pai */
 
-        display: flex;
-        flex-direction: column;
-        justify-content: space-between;
-
-        & .price {
-          display: flex;
-          flex-direction: column;
-          align-items: start;
-
-          & h3 {
-            color: var(--blue-light);
+      &:hover{
+        
+          /* card esquerda */
+        & > div:nth-child(1){
+          animation: card-appear-left 800ms ease  forwards;
           }
 
-          & zin-pricing {
-            padding-block: 1.5rem 0.5rem;
-            font: 700 2.5rem / normal var(--ff-default);
+          & div.card-highlight{
+            animation: card-up 800ms ease forwards;
+            background-color: var(--shape-base);
+          }
 
-            & small {
-              font: 700 1rem / normal var(--ff-default);
+           /* card direita*/
+        & > div:nth-child(3){
+          animation: card-appear-right 800ms ease forwards ;
+      }
+        
+      }
+      
+
+      /* estilos de cards */
+
+      /* card esquerda */
+      & > div:nth-child(1){
+        
+        transform: translate(105.5%);
+       
+        position: relative;
+        transition: transform 800ms ease;
+        
+        animation: card-out-left 800ms ease forwards;
+        
+        & div.stars-left{
+
+          position: absolute;
+
+          top: 0;
+          left: -40px;
+
+          & img:first-child{
+            width: 13px;
+            height: auto;
+          }
+
+          & img:last-child{
+            width: 26px;
+            height: auto;
+
+            position: absolute;
+            top: -25px;
+            left: 10px;
+          }
+
+          & img:first-child, & img:last-child{
+            transition: rotate 800ms ease;
+          }
+        }
+
+        & div.monthly-card{
+          width: 18rem;
+          height: 26rem;
+          padding: 2rem 1.75rem 1.75rem 1.75rem;
+  
+          background-color: var(--shape-base);
+          border: 1px solid var(--shape-stroke);
+          border-radius: 1.5rem;
+
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+
+          transition: transform 800ms ease;
+  
+  
+          & .price {
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+  
+            & h3 {
+              color: var(--blue-light);
+            }
+  
+            & zin-pricing {
+              padding-block: 1.5rem 0.5rem;
+              font: 700 2.5rem / normal var(--ff-default);
+  
+              & small {
+                font: 700 1rem / normal var(--ff-default);
+              }
+            }
+  
+            p {
+              font: 400 0.875rem/1.4 var(--ff-default);
+            }
+          }
+  
+          & .details {
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+  
+            gap: 1.5rem;
+  
+            & ul {
+              display: grid;
+              gap: 13px;
+            }
+  
+            & ul li {
+              font: 400 0.75rem/1.4 var(--ff-default);
+  
+              display: flex;
+              gap: 0.5rem;
+            }
+  
+            & a {
+              font: 700 0.875rem / normal var(--ff-default);
+  
+              background-color: var(--blue-dark);
+              padding: 0.75rem 3.34375rem;
+              border-radius: 0.5rem;
+              width: 100%;
             }
           }
 
-          p {
-            font: 400 0.875rem/1.4 var(--ff-default);
+          &:hover{
+            background-color: var(--shape-hover);
+            transform: translateY(-10px);
           }
         }
 
-        & .details {
-          display: flex;
-          flex-direction: column;
-          align-items: start;
+        /* hover de rotação de estrelas */
 
-          gap: 1.5rem;
-
-          & ul {
-            display: grid;
-            gap: 13px;
-          }
-
-          & ul li {
-            font: 400 0.75rem/1.4 var(--ff-default);
-
-            display: flex;
-            gap: 0.5rem;
-          }
-
-          & a {
-            font: 700 0.875rem / normal var(--ff-default);
-
-            background-color: var(--blue-dark);
-            padding: 0.75rem 3.34375rem;
-            border-radius: 0.5rem;
-            width: 100%;
+        &:hover{
+          & .stars-left{
+            & img:first-child{
+              rotate: 20deg;
+            }
+  
+            & img:last-child{
+              rotate: -20deg;
+            }
           }
         }
       }
-      
-      /* card em destaque */
+
+      /* card destaque */
       & div.card-highlight {
+        animation: card-down 800ms ease forwards;
+        
         width: 18rem;
+        height: 26rem;
         padding: 2rem 1.75rem 1.75rem 1.75rem;
 
-        background-color: var(--shape-base);
+        background-color: var(--shape-hover);
         border: 1px solid var(--shape-stroke);
         border-radius: 1.5rem;
 
@@ -285,13 +461,15 @@ section#pricing {
         position: relative;
 
         z-index: 1;
+        
+        transition: transform 800ms ease;
 
-        & > img {
+        & > img[src*="Bunny"] {
           width: 45px;
-          height: 49px;
 
           position: absolute;
           top: -50px;
+          left: 30px;
         }
 
         & .price {
@@ -363,56 +541,229 @@ section#pricing {
             width: 100%;
           }
         }
-      }
 
-      /* card da esquerda */
-      & div.card:nth-child(2) {
-        rotate: -8deg;
+        &:hover{
+          background-color: var(--shape-hover);
+          transform: translateY(-10px);
+        }
       }
-
-      /* card da direita */
-      & div.card:nth-child(4) {
-        rotate: 8deg;
-      }
-
-      /* estrelas esquerda */
-      & div.stars-left {
+      
+      /* card direita*/
+      & > div:nth-child(3){
+        transform: translate(-105.5%);
         position: relative;
-        top: 0;
-        right: 20px;
 
-        img:nth-child(1) {
-          width: 0.8125rem;
+        animation: card-out-right 800ms ease forwards;
+        
+
+        & div.stars-right{
           position: absolute;
-          top: 30px;
-          right: 25px;
+          bottom: -40px;
+          right: 0;
+
+          
+
+          & img:first-child{
+            width: 13px;
+          }
+
+          & img:last-child{
+            width: 26px;
+
+            position: absolute;
+            left: 30px;
+            bottom: 10px;
+          }
+
+          & img:first-child, & img:last-child{
+            transition: rotate 800ms ease;
+          }
         }
 
-        img:nth-child(2) {
-          width: 1.625rem;
+        & div.annual-card {
+          width: 18rem;
+          height: 26rem;
+          padding: 2rem 1.75rem 1.75rem 1.75rem;
+  
+          background-color: var(--shape-base);
+          border: 1px solid var(--shape-stroke);
+          border-radius: 1.5rem;
+
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+          transition: transform 800ms ease;
+  
+  
+          & .price {
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+  
+            & h3 {
+              color: var(--blue-light);
+            }
+  
+            & zin-pricing {
+              padding-block: 1.5rem 0.5rem;
+              font: 700 2.5rem / normal var(--ff-default);
+  
+              & small {
+                font: 700 1rem / normal var(--ff-default);
+              }
+            }
+  
+            p {
+              font: 400 0.875rem/1.4 var(--ff-default);
+            }
+          }
+  
+          & .details {
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+  
+            gap: 1.5rem;
+  
+            & ul {
+              display: grid;
+              gap: 13px;
+            }
+  
+            & ul li {
+              font: 400 0.75rem/1.4 var(--ff-default);
+  
+              display: flex;
+              gap: 0.5rem;
+            }
+  
+            & a {
+              font: 700 0.875rem / normal var(--ff-default);
+  
+              background-color: var(--blue-dark);
+              padding: 0.75rem 3.34375rem;
+              border-radius: 0.5rem;
+              width: 100%;
+            }
+          }
+
+          &:hover{
+            background-color: var(--shape-hover);
+            transform: translateY(-10px);
+
+
+            
+          }
+        }
+
+        /* hover de rotação de estrelas */
+
+        &:hover{
+          & .stars-right{
+            & img:first-child{
+              rotate: -20deg;
+            }
+  
+            & img:last-child{
+              rotate: 20deg;
+            }
+          }
         }
       }
 
-      /* estrelas direita */
-      & div.stars-right {
+      /* Empilhamento de cards no hover */
+      & > div {
         position: relative;
-        top: 40px;
-        right: 30px;
-
-        img:nth-child(1) {
-          width: 0.8125rem;
-          position: absolute;
-          bottom: 0;
-          right: 15px;
-        }
-
-        img:nth-child(2) {
-          width: 1.625rem;
-          position: absolute;
-          bottom: 0;
-          left: 0;
-        }
+        
       }
+  
+      /* Empilhamento de cards no hover */
+      & > div:hover {
+        z-index: 3;
+      }
+
+    
     }
+  }
+}
+
+/* animações */
+
+@keyframes card-appear-left {
+  0% {
+    transform: translate(105.5%);
+    rotate: 0;
+    
+  }
+
+  70% {
+    transform: translate(-10px);
+  }
+
+  100% {
+    transform: translate(10px);
+    rotate: -8deg;
+  }
+}
+
+@keyframes card-out-left{
+  0% {
+    transform: translate(10px);
+    rotate: -8deg;
+    
+  }
+
+  100% {
+    transform: translate(105.5%);
+    rotate: 0;
+  }
+}
+
+
+
+@keyframes card-appear-right {
+  0% {
+    transform: translate(-105.5%);
+    rotate: 0;
+  }
+
+  70% {
+    transform: translate(10px);
+  }
+
+  100% {
+    transform: translate(-10px);
+    rotate: 8deg;
+  }
+}
+
+@keyframes card-out-right{
+  0% {
+    transform: translate(-10px);
+    rotate: 8deg;
+    
+  }
+
+  100% {
+    transform: translate(-105.5%);
+    rotate: 0;
+  }
+}
+
+
+
+@keyframes card-up {
+  to{
+    transform: translateY(-61px);
+  }
+}
+
+@keyframes card-down {
+  from{
+    transform: translateY(-61px);
+  }
+  
+  to{
+    transform: translateY(0);
   }
 }
