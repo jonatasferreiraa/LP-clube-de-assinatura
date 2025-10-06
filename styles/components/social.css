@@ -1,0 +1,62 @@
+a.social {
+  --bg-img: "";
+  width: 1.5rem;
+  height: 1.5rem;
+  display: inline-block;
+  padding: 0.5rem;
+  position: relative;
+  background: none;
+
+  &::after {
+    content: "";
+    width: 1.5rem;
+    height: 1.5rem;
+    position: absolute;
+    top: 0.5rem;
+    left: 0.5rem;
+    background: var(--bg-img) no-repeat center/contain;
+    z-index: 1;
+  }
+
+  &[aria-label="instagram"] {
+    --bg-img: url(/assets/icons/social-icons/instagram.svg);
+    &:hover {
+      --bg-img: url(/assets/icons/social-icons/instagram-hover.svg);
+    }
+  }
+
+  &[aria-label="twitter"] {
+    --bg-img: url(/assets/icons/social-icons/twitter.svg);
+    &:hover {
+      --bg-img: url(/assets/icons/social-icons/twitter-hover.svg);
+    }
+  }
+
+  &[aria-label="facebook"] {
+    --bg-img: url(/assets/icons/social-icons/facebook.svg);
+    &:hover {
+      --bg-img: url(/assets/icons/social-icons/facebook-hover.svg);
+    }
+  }
+
+  &[aria-label="discord"] {
+    --bg-img: url(/assets/icons/social-icons/discord.svg);
+    &:hover {
+      --bg-img: url(/assets/icons/social-icons/discord-hover.svg);
+    }
+  }
+
+  &[aria-label="whatsapp"] {
+    --bg-img: url(/assets/icons/social-icons/whatsapp.svg);
+    &:hover {
+      --bg-img: url(/assets/icons/social-icons/whatsapp-hover.svg);
+    }
+  }
+
+  &[aria-label="mail"] {
+    --bg-img: url(/assets/icons/social-icons/mail.svg);
+    &:hover {
+      --bg-img: url(/assets/icons/social-icons/mail-hover.svg);
+    }
+  }
+}
