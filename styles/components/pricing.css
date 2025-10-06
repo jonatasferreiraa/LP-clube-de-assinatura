@@ -23,6 +23,22 @@ section#pricing {
     gap: 16px;
     align-items: center;
 
+    
+    &::before {
+      content: "";
+
+      width: 50%;
+      height: auto;
+      aspect-ratio: 1/1;
+      border-radius: 50%;
+      background-color: var(--shape-base);
+
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      filter: blur(568px);
+    }
+
 
     & > div:nth-child(1){
       
@@ -103,7 +119,7 @@ section#pricing {
       background-color: var(--shape-base);
       border: 1px solid var(--shape-stroke);
       border-radius: 1.5rem;
-      width: 17rem;
+      width: 17.8rem;
       height: 25rem;
 
       display: flex;
@@ -289,6 +305,8 @@ section#pricing {
       margin-top: 118px;
 
       position: relative;
+
+
 
 
     
