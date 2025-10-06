@@ -43,6 +43,11 @@ html {
   background-color: var(--shape-background);
 
   overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  animation: page-appear 800ms linear backwards;
 }
 
 h1,
@@ -160,5 +165,11 @@ ul[role="list"] {
 
   .desktop-only {
     display: initial;
+  }
+}
+
+@keyframes page-appear {
+  from {
+    opacity: 0;
   }
 }

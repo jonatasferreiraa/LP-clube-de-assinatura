@@ -128,7 +128,7 @@ section.featured-text {
             opacity: 50%;
             filter: grayscale(1);
 
-            animation: color-initial 200ms ease forwards;
+            animation: color-initial 100ms ease forwards;
           }
 
           & span:nth-child(2) {
